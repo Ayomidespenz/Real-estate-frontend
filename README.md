@@ -1,73 +1,143 @@
-# React + TypeScript + Vite
+# Tenant Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, comprehensive real estate tenant dashboard built with React, TypeScript, and Tailwind CSS. Features a clean light green color scheme for a fresh, welcoming user experience.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 1. Property Overview
+- Property details and address
+- Unit specifications (square footage, rooms, floor)
+- Amenities list
+- Property manager contact information
+- 24/7 emergency contact
 
-## React Compiler
+### 2. Rent & Payments
+- Current balance display
+- Secure payment portal
+- Payment history with receipts
+- Multiple payment methods (Credit Card, ACH)
+- Auto-pay setup option
+- Late fee notifications
+- Lease summary
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 3. Maintenance Requests
+- Submit new maintenance requests with photos
+- Track request status (Pending, In Progress, Completed)
+- Priority levels (Low, Medium, High, Emergency)
+- Request history
+- Common issues quick access
+- Emergency maintenance hotline
 
-## Expanding the ESLint configuration
+### 4. Notifications
+- Real-time updates for payments, maintenance, and events
+- Customizable notification preferences
+- Multiple delivery methods (Email, SMS, Push)
+- Unread notification tracking
+- Notification categories
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 5. Lease Agreement
+- Digital lease document access
+- Key terms and conditions
+- Important dates tracking
+- Related documents (inspection reports, parking agreements)
+- Lease renewal requests
+- Move-out notice submission
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 6. Community
+- Community events calendar
+- Building announcements
+- Neighborhood information
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 7. Feedback & Support
+- Anonymous feedback submission
+- Satisfaction surveys
+- Help center access
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 8. Account Settings
+- Personal information management
+- Notification preferences
+- Contact details updates
+- Language and accessibility options
+
+## Tech Stack
+
+- **React 19** - UI framework
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Styling
+- **Lucide React** - Icons
+- **Vite** - Build tool
+- **React Router** - Navigation (ready for multi-page setup)
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+ installed
+- npm or yarn package manager
+
+### Installation
+
+1. Install dependencies:
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Start the development server:
+```bash
+npm run dev
 ```
+
+3. Open your browser and navigate to `http://localhost:5173`
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+## Color Scheme
+
+The dashboard uses a light green color palette:
+- Primary: `#22c55e` (Green 500)
+- Secondary: `#dcfce7` (Green 100)
+- Background: `#f0fdf4` (Green 50)
+- Accent: `#86efac` (Green 300)
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── PropertyOverview.tsx
+│   ├── RentPayment.tsx
+│   ├── MaintenanceRequests.tsx
+│   ├── Notifications.tsx
+│   └── LeaseAgreement.tsx
+├── App.tsx
+├── App.css
+├── index.css
+└── main.tsx
+```
+
+## Future Enhancements
+
+- Backend API integration
+- Real payment gateway (Stripe, PayPal)
+- Smart home device integration
+- Mobile app version
+- Multi-language support
+- Dark mode
+- Document e-signature
+- Tenant-to-tenant messaging
+- Maintenance scheduling calendar
+
+## Security Features
+
+- Secure authentication (ready for implementation)
+- SSL encryption
+- Two-factor authentication support
+- Secure payment processing
+- Data privacy compliance
+
+## License
+
+MIT
